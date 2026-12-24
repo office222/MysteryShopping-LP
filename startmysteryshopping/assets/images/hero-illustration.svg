@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 400" role="img" aria-hidden="true">
+  <circle cx="250" cy="200" r="170" fill="#E8D7BC"/>
+  <circle cx="380" cy="80" r="26" fill="#FFFFFF" opacity=".7"/>
+  <!-- shopping bag -->
+  <path d="M300 170 q0 -45 40 -45 q40 0 40 45" fill="none" stroke="#2B2622" stroke-width="7" stroke-linecap="round"/>
+  <rect x="270" y="165" width="140" height="160" rx="14" fill="#B9783E"/>
+  <rect x="270" y="165" width="140" height="26" rx="10" fill="#A3672F"/>
+  <!-- clipboard -->
+  <rect x="140" y="92" width="170" height="236" rx="16" fill="#FFFFFF" stroke="#2B2622" stroke-width="4"/>
+  <rect x="190" y="76" width="70" height="30" rx="9" fill="#1E6B5C"/>
+  <g stroke-linecap="round" stroke-linejoin="round">
+    <path d="M166 150 l9 9 l17 -19" fill="none" stroke="#1E6B5C" stroke-width="6"/>
+    <rect x="206" y="144" width="80" height="10" rx="5" fill="#E3D9CA"/>
+    <path d="M166 200 l9 9 l17 -19" fill="none" stroke="#1E6B5C" stroke-width="6"/>
+    <rect x="206" y="194" width="66" height="10" rx="5" fill="#E3D9CA"/>
+    <path d="M166 250 l9 9 l17 -19" fill="none" stroke="#1E6B5C" stroke-width="6"/>
+    <rect x="206" y="244" width="74" height="10" rx="5" fill="#E3D9CA"/>
+  </g>
+  <!-- magnifying glass -->
+  <circle cx="128" cy="300" r="44" fill="#FFFFFF" fill-opacity=".75" stroke="#2B2622" stroke-width="10"/>
+  <path d="M96 332 L66 362" stroke="#2B2622" stroke-width="14" stroke-linecap="round"/>
+  <!-- sparkles -->
+  <path d="M410 230 l6 14 l14 6 l-14 6 l-6 14 l-6 -14 l-14 -6 l14 -6z" fill="#1E6B5C"/>
+  <path d="M92 120 l4 9 l9 4 l-9 4 l-4 9 l-4 -9 l-9 -4 l9 -4z" fill="#B9783E"/>
+</svg>

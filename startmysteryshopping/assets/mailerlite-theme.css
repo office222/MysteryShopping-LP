@@ -1,0 +1,70 @@
+/* Display the supplied full-resolution ebook cover. */
+.cover-frame {
+  position: relative;
+  z-index: 1;
+  width: min(100%, 360px);
+  margin-inline: auto;
+}
+.ebook-cover .cover-frame img {
+  width: 100%;
+  height: auto;
+  border-radius: 6px;
+  box-shadow: var(--shadow);
+}
+@media (max-width: 880px) {
+  .cover-frame { width: min(100%, 280px); }
+}
+
+/* Harmonize the supplied MailerLite embed with the original landing page. */
+#launch { scroll-margin-top: 82px; }
+.form-card { min-width: 0; }
+#mlb2-50327930.ml-form-embedContainer .ml-form-embedWrapper {
+  background: transparent;
+  max-width: 100%;
+}
+#mlb2-50327930.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody,
+#mlb2-50327930.ml-form-embedContainer .ml-form-embedWrapper .ml-form-successBody {
+  padding: 0;
+}
+#mlb2-50327930.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-embedContent h4,
+#mlb2-50327930.ml-form-embedContainer .ml-form-embedWrapper .ml-form-successBody .ml-form-successContent h4 {
+  font-family: var(--serif);
+  font-weight: 700;
+  font-size: 1.5rem;
+  color: var(--ink);
+}
+#mlb2-50327930.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-embedContent p {
+  font-family: var(--sans);
+  color: var(--ink-soft);
+  font-size: 1rem;
+  line-height: 1.5;
+}
+#mlb2-50327930.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-fieldRow input {
+  font-family: var(--sans);
+  font-size: 16px !important;
+  padding: 12px !important;
+  border-radius: 10px !important;
+}
+#mlb2-50327930.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-embedSubmit button.primary {
+  background-color: var(--accent) !important;
+  border-color: var(--accent) !important;
+  border-radius: 999px !important;
+  font-family: var(--sans);
+  font-size: 1rem !important;
+  padding: 14px !important;
+}
+#mlb2-50327930.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-embedSubmit button.primary:hover {
+  background-color: var(--accent-dark) !important;
+}
+@media (max-width: 400px) {
+  .form-card { padding: 1.25rem 1rem; }
+}
+
+@media (max-width: 560px) { .nav-optional { display: list-item; } .nav-list { gap: .3rem; } .nav-list a:not(.btn) { font-size: .85rem; } .header-inner { gap: .5rem; } }
+@media (min-width: 881px) and (max-width: 1050px) {
+  #mlb2-50327930 .g-recaptcha { transform: scale(.85); transform-origin: top left; }
+  #mlb2-50327930 .ml-form-recaptcha { width: 260px; }
+}
+@media (max-width: 360px) {
+  .nav-optional { display: none; }
+}
